@@ -14,7 +14,7 @@
 
 > **This is a public showcase.** The code is not published here. This page describes a complete, working product whose full source lives in a private repository and is offered for sale as an exclusive-rights asset. See [Acquisition](#acquisition) below.
 
-Nexus Identity is a complete identity and access management application: users sign in with FIDO2/WebAuthn passkeys or TOTP, keep credentials in a client-side AES-256-GCM encrypted vault, and administer teams, roles, policies, and audit trails across 45 screens. It ships with Stripe billing rails, transactional email, SSO (Google, Apple, SAML, Okta/Entra OAuth), and an institutional design system with dark and light themes — approximately 36,500 lines of TypeScript/React, designed from the start to be rebranded from a single configuration file and operated under your own name.
+Nexus Identity is a complete identity and access management application: users sign in with FIDO2/WebAuthn passkeys or TOTP, keep credentials in a client-side AES-256-GCM encrypted vault, and administer teams, roles, policies, and audit trails across 40+ screens. It ships with Stripe billing rails, transactional email, SSO (Google, Apple, SAML, Okta/Entra OAuth), and an institutional design system with dark and light themes — approximately 34,000 lines of TypeScript/React, designed from the start to be rebranded from a single configuration file and operated under your own name.
 
 ## Feature highlights
 
@@ -23,7 +23,7 @@ Nexus Identity is a complete identity and access management application: users s
 - **Encrypted vault** — AES-256-GCM via the Web Crypto API with PBKDF2-SHA-256 key derivation at 600,000 iterations; re-verification gate (passkey or TOTP) after 30 minutes. TOTP seeds are also encrypted at rest before leaving the browser.
 - **Billing rails** — Stripe Checkout, Customer Portal, and a signature-verified webhook recording subscription state server-side
 - **SSO** — Google OAuth, Apple Sign-In with server-side token exchange, a SAML 2.0 ACS endpoint, Okta/Entra ID OAuth connect
-- **Governance** — role-based access control (5 roles), just-in-time access grants, conditional access rules, break-glass emergency access, audit logging synced to the database
+- **Access control** — role-based access control (5 roles), security policies, and audit logging synced to the database
 - **Teams** — shared vaults, member management, tasks, chat, and documents
 - **Tiered plans** — five plans mapped to feature flags and seat counts
 - **White-label by design** — one config file (`brand.config.ts`) carries the product identity; deploys on Cloudflare Pages + Supabase with no server to manage
@@ -38,7 +38,7 @@ _More screens (dashboard, encrypted vault, passkeys, billing, admin) available t
 
 ## Design system
 
-The UI is built on an institutional Tailwind CSS design system — Radix-based components, a restrained graphite palette with a single accent, consistent typography and spacing, WCAG-conscious contrast, and dark/light themes — applied uniformly across all 45 screens, with error boundaries on every page.
+The UI is built on an institutional Tailwind CSS design system — Radix-based components, a restrained graphite palette with a single accent, consistent typography and spacing, WCAG-conscious contrast, and dark/light themes — applied uniformly across all 40+ screens, with error boundaries on every page.
 
 ## Tech stack
 
