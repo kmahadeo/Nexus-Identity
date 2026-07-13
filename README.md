@@ -30,6 +30,12 @@ Nexus Identity is a complete identity and access management application: users s
 
 Some enterprise-facing surfaces (SCIM directory sync, behavioral biometrics, certain vendor federation cards) are UI demonstrations rather than live integrations. The full codebase documents feature status honestly, item by item, in a Real-vs-Demo matrix — buyers get the complete accounting.
 
+## Screenshots
+
+![Landing page](docs/screenshots/landing.png)
+
+_More screens (dashboard, encrypted vault, passkeys, billing, admin) available to vetted buyers._
+
 ## Design system
 
 The UI is built on an institutional Tailwind CSS design system — Radix-based components, a restrained graphite palette with a single accent, consistent typography and spacing, WCAG-conscious contrast, and dark/light themes — applied uniformly across all 45 screens, with error boundaries on every page.
